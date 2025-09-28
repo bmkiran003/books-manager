@@ -1,0 +1,21 @@
+###
+POST http://localhost:8080/publishers/books
+Content-Type: application/json
+
+{
+  "name": "Kiran_Project_Book",
+  "imageUrl": "kiran_project_book.jpg",
+  "publisher": { "publisherId": 1 },
+  "authors": [{ "authorId": 1 }]
+}
+
+###
+PUT http://localhost:8080/publishers/books/2
+Content-Type: application/json
+
+{
+  "name": "Updated_Kiran_Project_Book",
+  "imageUrl": "updated_kiran_project_book.jpg",
+  "publisher": { "publisherId": 3 },
+  "authors": [{ "authorId": 5 }]
+}
